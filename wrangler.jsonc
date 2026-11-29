@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers config. The database is created for you on first deploy.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "quizzy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "quizzy-db" }
+  ],
+  "observability": { "enabled": true }
+}
