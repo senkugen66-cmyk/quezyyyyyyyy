@@ -207,7 +207,8 @@
       var r = Q.results[state.result];
       share(shareLink(false), 'I got ' + (r ? r.name : 'mine') + '. who are you?', null);
     }
-    if (a === 'skip') { setTimeout(unlock, 300); } // link opens in a new tab, result shows here
+    // 'Skip the time' and 'Get the password' only open your link in a new tab.
+    // They never reveal the result: only the password, the timer or the friend referrals do.
     if (a === 'retake') { state = { answers: [], step: 0, refCode: state.refCode || null }; persist(); renderQuestion(); }
   });
 

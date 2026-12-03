@@ -248,7 +248,7 @@ export async function quizPage(ctx, slug) {
   </section>
 </main>
 <script>window.QUIZ = ${JSON.stringify(config).replace(/</g, '\\u003c').replace(/&/g, '\\u0026')};</script>
-<script src="/assets/quiz.js?v=2" defer></script>
+<script src="/assets/quiz.js?v=3" defer></script>
 ${await foot(ctx)}`;
   return html(body, 200, { 'Cache-Control': quiz.published ? 'public, max-age=60' : 'no-store' });
 }

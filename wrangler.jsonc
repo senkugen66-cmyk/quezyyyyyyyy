@@ -1,7 +1,7 @@
 {
   // Cloudflare Workers config. The database is created for you on first deploy.
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "quizzy",
+  "name": "quezyyyyyyyy",
   "main": "src/index.js",
   "compatibility_date": "2026-11-01",
   "assets": { "directory": "./public" },
